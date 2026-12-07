@@ -1,0 +1,346 @@
+import type { CaseStory } from './site'
+
+export const kolesaClubStoryPt: CaseStory = {
+  kicker: 'Estudo de caso · loja online, catálogo, Bitrix',
+  lead: [
+    'Quem tem um carro não procura «pneus» — procura um tamanho concreto: 225/45 R17, offset, furação. Se o site não permite escolher pelo carro e ver o stock, a pessoa liga — ou vai à concorrência.',
+    'A Kolesa Club reuniu num só catálogo 741 tamanhos de pneus e 1051 jantes: entrada pelo automóvel e pelos parâmetros, preço e stock na ficha, entrega em Moscovo e na Rússia, e serviço de pneus na Yuzhnoportovaya. Por trás da montra está o Bitrix num VPS próprio, importação de tabelas de fornecedores e exportações para marketplaces.',
+  ],
+  facts: [
+    { label: 'Cliente', value: 'Kolesa Club · centro de pneus em Moscovo' },
+    { label: 'Geografia', value: 'Moscovo e região de Moscovo · envio postal para toda a Rússia' },
+    { label: 'Tarefa', value: 'escolher o tamanho para o carro e ver preço e stock' },
+    { label: 'Papel', value: 'catálogo, template, integrações, servidor, automação de preços' },
+    { label: 'Formato', value: '2192 URLs públicas: 741 pneus, 1051 jante, 361 secções de catálogo' },
+    { label: 'Stack', value: '1C-Bitrix · Aspro Tires 2 · PHP 8.2 · MySQL 8 · nginx' },
+  ],
+  metrics: [
+    { value: '2192', label: 'URLs públicas', note: 'produtos, secções, páginas e endereços de serviço' },
+    { value: '741', label: 'tamanhos de pneus', note: 'de R13 a R23, incluindo 16C' },
+    { value: '1051', label: 'jantes', note: 'de R14 a R23 com PCD, ET e DIA' },
+    { value: '361', label: 'secções de catálogo', note: '141 para pneus e 220 para jantes' },
+  ],
+  blocks: [
+    {
+      kind: 'text',
+      title: 'Para quem e porquê',
+      lead: 'O comprador chega com um tamanho, não com uma marca.',
+      paragraphs: [
+        'Pneus e jantes compram-se para um carro concreto: diâmetro, largura, perfil, número de furos, furação, offset e diâmetro do cubo são todos importantes. Se o site começa numa marca e termina em «contacte-nos», o comprador liga só para saber se a peça serve e se há stock.',
+        'Aqui o catálogo começa na seleção: por marca, modelo, ano e versão, ou por parâmetros. A ficha mostra preço, stock e características; ao lado estão a comparação, os guardados e a compra num clique. A loja tem um ponto de recolha físico e serviço de pneus na Yuzhnoportovaya, por isso a recolha e a troca sazonal de rodas fazem parte do mesmo percurso.',
+        'Por trás da montra está a parte operacional: as tabelas dos fornecedores chegam em XLSX e XML, o catálogo atualiza-se por calendário e os produtos vão para o Avito, VK, Facebook e Yandex Business a partir de uma só base. Sem isso, um catálogo com mil artigos afasta-se rapidamente da realidade.',
+      ],
+      aside: {
+        title: 'O que não podia desaparecer',
+        items: [
+          '741 tamanhos de pneus e 1051 jante com preço e stock.',
+          'Seleção pelo automóvel e pelos parâmetros.',
+          'Carrinho, comparação e guardados.',
+          'Entrega em Moscovo, correio russo e recolha.',
+          'Serviço de pneus e armazenamento sazonal junto à recolha.',
+          'Importação de tabelas e exportações para marketplaces.',
+        ],
+      },
+    },
+    {
+      kind: 'table',
+      title: 'O comprador chega com um tamanho',
+      lead: 'Um catálogo comum começa numa marca. Este tem várias entradas, e cada uma responde à pergunta do comprador.',
+      columns: ['Pergunta do comprador', 'O que um catálogo comum faz', 'O que fizemos aqui'],
+      rows: [
+        [
+          '«Que pneus servem no meu carro?»',
+          'Uma lista de marcas e categorias',
+          'Seleção por marca, modelo, ano e versão — em separado para pneus e jantes',
+        ],
+        [
+          '«Esta jante serve?»',
+          'Uma tabela de características',
+          'Filtros por diâmetro, largura, PCD, offset e diâmetro do cubo',
+        ],
+        [
+          '«Há stock?»',
+          '«Pergunte ao gestor»',
+          'Stock em armazém e quantidade para encomendar na própria ficha',
+        ],
+        [
+          '«Quando chega?»',
+          'Uma frase genérica sobre entregas',
+          'Seis zonas de estafeta em Moscovo e região com preço, correio russo e recolha',
+        ],
+        [
+          '«Onde vou?»',
+          'Uma morada no rodapé',
+          'Ponto de recolha e serviço de pneus na Yuzhnoportovaya com telefone e marcação',
+        ],
+      ],
+      note: 'Produto, stock e entrega respondem a uma pergunta: «Vou receber o que serve no meu carro?»',
+    },
+    {
+      kind: 'brand',
+      title: 'Ideia: vermelho sobre preto e branco',
+      lead: 'A identidade da Kolesa Club assenta no logótipo, na fotografia a preto e branco das rodas e num único acento vermelho.',
+      paragraphs: [
+        'O símbolo KOLESA CLUB é uma palavra preta com legenda vermelha. Está no cabeçalho, nas capas das rodas nas fotografias e nas fichas de produto; o vermelho repete-se nos botões, nos preços e no item ativo do menu.',
+        'A tipografia principal é PT Sans Caption: títulos, navegação e preços partilham a mesma família, por isso o catálogo lê-se como catálogo e não como um conjunto de blocos. Open Sans é usada em elementos de serviço da interface.',
+        'As fotografias dos produtos não são tingidas: uma jante deve manter a cor que o comprador vai receber. O vermelho não inunda as páginas — marca a ação: «Selecionar», «No carrinho», «Comprar num clique».',
+      ],
+      logo: '/images/cases/kolesa-club/logo.svg',
+      logoAlt: 'Logótipo KOLESA CLUB',
+      type: {
+        display: 'PT Sans Caption Bold',
+        text: 'PT Sans Caption',
+        note: 'A PT Sans Caption é carregada do Google Fonts; Open Sans é usada em elementos de serviço.',
+      },
+    },
+    {
+      kind: 'palette',
+      title: 'Paleta: branco, cinza, preto, vermelho',
+      lead: 'A cor separa o produto, as faixas de serviço e a ação.',
+      items: [
+        { name: 'paper', hex: '#FFFFFF', role: 'fundo de páginas e fichas de produto' },
+        { name: 'surface', hex: '#F6F6F7', role: 'rodapé e faixas de serviço' },
+        { name: 'ink', hex: '#222222', role: 'navegação e títulos' },
+        { name: 'text', hex: '#555555', role: 'descrições e características' },
+        { name: 'action', hex: '#B41818', role: 'botões, preços e links ativos' },
+      ],
+    },
+    {
+      kind: 'wireframes',
+      title: 'Estrutura: do tamanho à encomenda',
+      lead: 'Primeiro o percurso do comprador, depois os blocos. Cada ecrã responde a uma pergunta.',
+      items: [
+        {
+          title: 'Primeiro ecrã',
+          caption: 'Banner com rodas, telefone, pesquisa e carrinho; abaixo, dois seletores: pneus e jantes.',
+          art: 'hero',
+        },
+        {
+          title: 'Catálogo',
+          caption: 'Filtros por parâmetros e por carro, grelha de marcas e depois produtos com preço e stock.',
+          art: 'proof',
+        },
+        {
+          title: 'Ficha de produto',
+          caption: 'Foto, preço, stock, quantidade, compra num clique e características do tamanho.',
+          art: 'process',
+        },
+      ],
+    },
+    {
+      kind: 'figures',
+      title: 'Início, seleção e ficha',
+      lead: 'Capturas do site em produção. A loja existe apenas em russo, por isso a interface é a mesma em todas as línguas deste caso — russa.',
+      items: [
+        {
+          src: '/images/cases/kolesa-club/hero.webp',
+          src2x: '/images/cases/kolesa-club/hero-2x.webp',
+          alt: 'Primeiro ecrã de kolesaclub.ru com banner de jantes e seleção de pneus e jantes',
+          caption: 'Primeiro ecrã: banner com rodas, telefone, pesquisa, conta e carrinho; abaixo, seleção de pneus e de jantes por parâmetros ou por carro.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/kolesa-club/selector.webp',
+          src2x: '/images/cases/kolesa-club/selector-2x.webp',
+          alt: 'Catálogo de pneus com a seleção por automóvel ativa',
+          caption: 'Seleção por carro: marca, modelo, ano e versão. O mesmo interruptor existe para as jantes.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+        {
+          src: '/images/cases/kolesa-club/tire.webp',
+          src2x: '/images/cases/kolesa-club/tire-2x.webp',
+          alt: 'Ficha do pneu Michelin 225/45 R17 X-Ice North 4',
+          caption: 'Ficha de pneu: 29 900 ₽ a 1 de dezembro de 2026, 4 unidades em stock, características do tamanho, «No carrinho» e «Comprar num clique».',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+      ],
+    },
+    {
+      kind: 'figures',
+      title: 'Jantes, entrega, pneus e telemóvel',
+      lead: 'Os ecrãs que fecham as dúvidas depois de escolher o tamanho.',
+      items: [
+        {
+          src: '/images/cases/kolesa-club/wheel.webp',
+          src2x: '/images/cases/kolesa-club/wheel-2x.webp',
+          alt: 'Ficha da jante HMD 507 com fotografia e características',
+          caption: 'Ficha de jante: foto de uma montagem, 10 000 ₽, 8 unidades em stock e os parâmetros — largura 7.5, PCD 5×114.3, ET35, DIA 73.1.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+        {
+          src: '/images/cases/kolesa-club/delivery.webp',
+          src2x: '/images/cases/kolesa-club/delivery-2x.webp',
+          alt: 'Tabela de zonas de entrega por estafeta em Moscovo e região',
+          caption: 'Entrega: seis zonas do MKAD até 50 km com preços de 1500–4000 ₽, correio russo e recolha no armazém.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/kolesa-club/fitting.webp',
+          src2x: '/images/cases/kolesa-club/fitting-2x.webp',
+          alt: 'Preços de serviço de pneus para um automóvel de 16 polegadas',
+          caption: 'Serviço de pneus: pacote para um ligeiro de 16" — 3500 ₽, troca de um conjunto pronto — 2500 ₽, armazenamento sazonal — 5000 ₽.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+        {
+          src: '/images/cases/kolesa-club/mobile.webp',
+          src2x: '/images/cases/kolesa-club/mobile-2x.webp',
+          alt: 'Primeiro ecrã de kolesaclub.ru no telemóvel',
+          caption: 'Telemóvel: o mesmo primeiro ecrã, o menu recolhe num ícone, a seleção de pneus passa a uma coluna.',
+          size: 'phone',
+          width: 390,
+          height: 844,
+        },
+      ],
+    },
+    {
+      kind: 'cards',
+      title: 'Detalhes que eliminam dúvidas',
+      lead: 'Não «uma vasta gama», mas uma entrada clara e stock honesto.',
+      items: [
+        {
+          tag: 'Seleção',
+          title: 'Por carro e por parâmetros',
+          text: 'Marca, modelo, ano e versão — ou largura, perfil, diâmetro, estação e picos. Para jantes em separado: PCD, offset e cubo.',
+        },
+        {
+          tag: 'Gama',
+          title: '66 marcas de pneus',
+          text: '741 tamanhos de R13 a R23, incluindo 16C; verão, inverno, com e sem picos.',
+        },
+        {
+          tag: 'Jantes',
+          title: '110 marcas, R14–R23',
+          text: '1051 jantes com largura, offset, número de furos, furação e diâmetro do cubo.',
+        },
+        {
+          tag: 'Stock',
+          title: 'Quantidade na ficha',
+          text: '«Em stock (4)» e quantidade para encomendar. Não uma promessa de «contacte-nos», mas um número do armazém.',
+        },
+        {
+          tag: 'Encomenda',
+          title: 'Carrinho e um clique',
+          text: 'Comparação, guardados e compra num clique; o preço aplica-se à loja online.',
+        },
+        {
+          tag: 'Serviço',
+          title: 'Recolha e pneus',
+          text: 'Recolha no armazém da Yuzhnoportovaya, estafeta em Moscovo e região, correio russo; serviço de pneus e armazenamento sazonal.',
+        },
+      ],
+    },
+    {
+      kind: 'bars',
+      title: 'De que é feito o site',
+      lead: '2192 endereços são produtos, secções e páginas de serviço, não uma única página inicial longa.',
+      unit: 'URLs públicas',
+      items: [
+        { label: 'Produtos', value: 1792, display: '1792' },
+        { label: 'Secções de catálogo', value: 361, display: '361' },
+        { label: 'Páginas e serviços', value: 39, display: '39' },
+      ],
+      note: 'Fonte: sitemap.xml de kolesaclub.ru, 1 de dezembro de 2026. 741 + 1051 = 1792 produtos; 141 + 220 = 361 secções; 39 — páginas estáticas, lojas, serviços, clientes e endereços de serviço.',
+    },
+    {
+      kind: 'table',
+      title: 'Engenharia: um VPS e Bitrix sem camadas externas',
+      lead: 'Catálogo, base de dados, importações e exportações vivem numa só máquina para a loja não depender de serviços de terceiros.',
+      columns: ['Camada', 'Solução', 'O que dá'],
+      rows: [
+        [
+          'Servidor',
+          'VPS: 4 vCPU, 8 GB RAM, 79 GB SSD em CentOS Stream 9',
+          'Site, base de dados, cache e monitorização num só host; tudo se atualiza e faz backup num lugar.',
+        ],
+        [
+          'Web',
+          'nginx 1.26 e PHP-FPM 8.2',
+          'O nginx serve os ficheiros estáticos, os pedidos PHP passam pelo pool FPM; os certificados TLS renovam-se com dehydrated.',
+        ],
+        [
+          'Plataforma',
+          '1C-Bitrix 26.11 e o template Aspro Tires 2',
+          'Catálogo, carrinho, comparação, conta e administração de origem, sem montra feita de raiz.',
+        ],
+        [
+          'Base e cache',
+          'MySQL 8 (Percona) e memcached',
+          'Produtos e preços ficam na base, a cache absorve pedidos repetidos.',
+        ],
+        [
+          'Importação',
+          'esol.importexportexcel e esol.importxml',
+          'As tabelas XLSX e XML dos fornecedores entram no catálogo por calendário; preço e stock acompanham o fornecimento.',
+        ],
+        [
+          'Exportação',
+          'acrit.exportproplus',
+          'Avito, VK, Facebook, Yandex Business e tabelas XLSX saem de uma só base por perfil.',
+        ],
+        [
+          'Automação',
+          'Bot de Telegram e dashboard em Python',
+          'Um lote de tabelas do Telegram passa pelo Google Sheets, Bitrix e exportações; passos e tempos ficam visíveis no chat.',
+        ],
+        [
+          'Monitorização',
+          'Zabbix e cron do Bitrix',
+          'O agente vigia o servidor; o cron atualiza preços, exportações e envios.',
+        ],
+        [
+          'SEO',
+          'Sitemap com 2192 URLs',
+          'A pesquisa vê produtos, secções e páginas; cada ficha tem o seu endereço.',
+        ],
+      ],
+    },
+    {
+      kind: 'flow',
+      title: 'O percurso do comprador',
+      lead: 'Um cenário — do tamanho à recolha.',
+      steps: [
+        { label: '01', text: 'Entra no site e escolhe seleção pelo carro ou pelos parâmetros.' },
+        { label: '02', text: 'Abre a ficha e confirma características, preço e stock.' },
+        { label: '03', text: 'Adiciona ao carrinho ou compra num clique.' },
+        { label: '04', text: 'Escolhe entrega, recolha ou serviço de pneus na Yuzhnoportovaya.' },
+        { label: '05', text: 'Recolhe a encomenda ou vem trocar as rodas; o armazenamento sazonal é ao lado.' },
+      ],
+    },
+    {
+      kind: 'text',
+      title: 'Resultado',
+      lead: 'O catálogo passou a ser o lugar onde tamanho, preço e stock se encontram antes da chamada.',
+      paragraphs: [
+        'O comprador encontra pneus ou jantes para o seu carro ou por parâmetros e vê preço e stock na ficha. Seleção, comparação e carrinho funcionam no mesmo catálogo; entrega, recolha e serviço de pneus estão descritos com preços, não com frases gerais.',
+        'Um catálogo de 1792 produtos atualiza-se a partir das tabelas dos fornecedores e sai para quatro marketplaces a partir de uma base. Isso retira a reconciliação manual e permite à loja ter a gama que os fornecedores realmente têm.',
+        'O servidor e a plataforma pertencem à loja: Bitrix, MySQL e nginx estão num VPS próprio, e as importações e exportações correm lá. O passo seguinte é recalcular gama e preços depois das entregas sazonais e confirmar que o stock corresponde ao armazém.',
+      ],
+      aside: {
+        title: 'O que pode verificar',
+        items: [
+          'Abrir /catalog/tires/: seleção por parâmetros e por carro.',
+          'Abrir a ficha do Michelin 225/45 R17 X-Ice North 4: preço, stock e características.',
+          'Abrir /catalog/wheels/: filtros de PCD, offset e diâmetro do cubo.',
+          'Abrir /help/delivery/: seis zonas de estafeta e correio russo.',
+          'Abrir /services/shinomontazh/: preços do pacote e do armazenamento sazonal.',
+        ],
+      },
+    },
+  ],
+  closing: {
+    title: 'Uma tarefa parecida?',
+    text: 'Se tem um catálogo com tamanhos, fornecedores e exportações para marketplaces, mostro-lhe como construir um só percurso da seleção à recolha, sem reconciliar tabelas à mão.',
+  },
+}

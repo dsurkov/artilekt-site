@@ -1,0 +1,346 @@
+import type { CaseStory } from './site'
+
+export const kolesaClubStoryEn: CaseStory = {
+  kicker: 'Case study · online store, catalogue, Bitrix',
+  lead: [
+    'A car owner is not looking for “tyres” — they are looking for one size: 225/45 R17, offset, bolt pattern. If the site cannot select by car and show stock, they call — or go to a competitor.',
+    'Kolesa Club put 741 tyre sizes and 1,051 wheels into one catalogue: entry by car and by parameters, price and stock on the product page, delivery across Moscow and Russia, and tyre fitting at Yuzhnoportovaya. Behind the storefront is Bitrix on the company’s own VPS, supplier price imports and exports to marketplaces.',
+  ],
+  facts: [
+    { label: 'Client', value: 'Kolesa Club · tyre centre in Moscow' },
+    { label: 'Geography', value: 'Moscow and the Moscow region · postal delivery across Russia' },
+    { label: 'Task', value: 'select the size for a car and see price and stock' },
+    { label: 'Role', value: 'catalogue, template, integrations, server, price automation' },
+    { label: 'Format', value: '2,192 public URLs: 741 tyres, 1,051 wheels, 361 catalogue sections' },
+    { label: 'Stack', value: '1C-Bitrix · Aspro Tires 2 · PHP 8.2 · MySQL 8 · nginx' },
+  ],
+  metrics: [
+    { value: '2,192', label: 'public URLs', note: 'products, sections, pages and service addresses' },
+    { value: '741', label: 'tyre sizes', note: 'from R13 to R23, including 16C' },
+    { value: '1,051', label: 'wheels', note: 'from R14 to R23 with PCD, ET and DIA data' },
+    { value: '361', label: 'catalogue sections', note: '141 for tyres and 220 for wheels' },
+  ],
+  blocks: [
+    {
+      kind: 'text',
+      title: 'Who it serves and why',
+      lead: 'The buyer arrives with a size, not a brand.',
+      paragraphs: [
+        'Tyres and wheels are bought for a specific car: diameter, width, profile, number of holes, bolt pattern, offset and hub diameter all matter. If a site starts with a brand and ends with “contact us”, the buyer calls just to find out whether a product fits and is in stock.',
+        'Here the catalogue starts with selection: by make, model, year and trim, or by parameters. The product page shows price, stock and specifications; comparison, saved items and one-click purchase sit next to them. The store runs a physical pickup point and tyre fitting on Yuzhnoportovaya, so collection and seasonal wheel changes are part of the same journey.',
+        'Behind the storefront is the operational side: supplier price lists arrive in XLSX and XML, the catalogue updates on a schedule, and products go to Avito, VK, Facebook and Yandex Business from one database. Without that, a thousand-item catalogue quickly drifts away from reality.',
+      ],
+      aside: {
+        title: 'What could not be lost',
+        items: [
+          '741 tyre sizes and 1,051 wheels with price and stock.',
+          'Selection by car and by parameters.',
+          'Cart, comparison and saved items.',
+          'Delivery in Moscow, Russian Post and pickup.',
+          'Tyre fitting and seasonal storage next to pickup.',
+          'Price imports and marketplace exports.',
+        ],
+      },
+    },
+    {
+      kind: 'table',
+      title: 'The buyer arrives with a size',
+      lead: 'A usual catalogue starts with a brand. This one has several entry points, and each answers the buyer’s question.',
+      columns: ['Buyer’s question', 'What a usual catalogue does', 'What we did here'],
+      rows: [
+        [
+          '“Which tyres fit my car?”',
+          'A list of brands and categories',
+          'Selection by make, model, year and trim — separately for tyres and wheels',
+        ],
+        [
+          '“Will this wheel fit?”',
+          'A specifications table',
+          'Filters by diameter, width, PCD, offset and hub diameter',
+        ],
+        [
+          '“Is it in stock?”',
+          '“Ask a manager”',
+          'Warehouse stock and order quantity directly on the product page',
+        ],
+        [
+          '“When will it arrive?”',
+          'A generic delivery sentence',
+          'Six courier zones across Moscow and the region with prices, Russian Post, pickup',
+        ],
+        [
+          '“Where do I go?”',
+          'An address in the footer',
+          'Pickup and tyre fitting on Yuzhnoportovaya with a phone number and booking',
+        ],
+      ],
+      note: 'Product, stock and delivery answer one question: “Will I get what fits my car?”',
+    },
+    {
+      kind: 'brand',
+      title: 'Idea: red on black and white',
+      lead: 'Kolesa Club’s identity rests on the logo, black-and-white wheel photography and one red accent.',
+      paragraphs: [
+        'The KOLESA CLUB mark is a black wordmark with a red subtitle. It sits in the header, on the wheel covers in the photos and on product cards; red repeats in buttons, prices and the active menu item.',
+        'The main typeface is PT Sans Caption: headings, navigation and prices share one family, so the catalogue reads like a catalogue rather than a set of blocks. Open Sans is used in service elements of the interface.',
+        'Product photos are not tinted: a wheel should stay the colour the buyer will receive. Red does not flood the pages — it marks the action: “Select”, “Add to cart”, “Buy in one click”.',
+      ],
+      logo: '/images/cases/kolesa-club/logo.svg',
+      logoAlt: 'KOLESA CLUB logo',
+      type: {
+        display: 'PT Sans Caption Bold',
+        text: 'PT Sans Caption',
+        note: 'PT Sans Caption is loaded from Google Fonts; Open Sans is used in service elements.',
+      },
+    },
+    {
+      kind: 'palette',
+      title: 'Palette: white, grey, black, red',
+      lead: 'Colour separates product, service strips and action.',
+      items: [
+        { name: 'paper', hex: '#FFFFFF', role: 'page and product card background' },
+        { name: 'surface', hex: '#F6F6F7', role: 'footer and service strips' },
+        { name: 'ink', hex: '#222222', role: 'navigation and headings' },
+        { name: 'text', hex: '#555555', role: 'descriptions and specifications' },
+        { name: 'action', hex: '#B41818', role: 'buttons, prices and active links' },
+      ],
+    },
+    {
+      kind: 'wireframes',
+      title: 'Structure: from size to order',
+      lead: 'The buyer journey first, blocks second. Every screen answers one question.',
+      items: [
+        {
+          title: 'First screen',
+          caption: 'A banner with wheels, phone, search and cart; below it, two selectors: tyres and wheels.',
+          art: 'hero',
+        },
+        {
+          title: 'Catalogue',
+          caption: 'Filters by parameters and by car, a brand grid, then products with price and stock.',
+          art: 'proof',
+        },
+        {
+          title: 'Product page',
+          caption: 'Photo, price, stock, quantity, one-click purchase and size specifications.',
+          art: 'process',
+        },
+      ],
+    },
+    {
+      kind: 'figures',
+      title: 'Home, selection and product page',
+      lead: 'Screenshots from the live site. The store exists in Russian only, so the interface is the same in every locale of this case — Russian.',
+      items: [
+        {
+          src: '/images/cases/kolesa-club/hero.webp',
+          src2x: '/images/cases/kolesa-club/hero-2x.webp',
+          alt: 'The kolesaclub.ru home page with a wheel banner and tyre and wheel selectors',
+          caption: 'First screen: a wheel banner, phone, search, account and cart; below it, tyre selection and wheel selection by parameters or by car.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/kolesa-club/selector.webp',
+          src2x: '/images/cases/kolesa-club/selector-2x.webp',
+          alt: 'Tyre catalogue with selection by car enabled',
+          caption: 'Selection by car: make, model, year and trim. The same switch exists for wheels.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+        {
+          src: '/images/cases/kolesa-club/tire.webp',
+          src2x: '/images/cases/kolesa-club/tire-2x.webp',
+          alt: 'Michelin 225/45 R17 X-Ice North 4 tyre product page',
+          caption: 'Tyre page: RUB 29,900 on 1 December 2026, four in stock, size specifications, “Add to cart” and “Buy in one click”.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+      ],
+    },
+    {
+      kind: 'figures',
+      title: 'Wheels, delivery, fitting and mobile',
+      lead: 'The screens that close the questions after the size is chosen.',
+      items: [
+        {
+          src: '/images/cases/kolesa-club/wheel.webp',
+          src2x: '/images/cases/kolesa-club/wheel-2x.webp',
+          alt: 'HMD 507 wheel product page with a photo and specifications',
+          caption: 'Wheel page: a photo from a fitting, RUB 10,000, eight in stock and the parameters — width 7.5, PCD 5×114.3, ET35, DIA 73.1.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+        {
+          src: '/images/cases/kolesa-club/delivery.webp',
+          src2x: '/images/cases/kolesa-club/delivery-2x.webp',
+          alt: 'Courier delivery zones table for Moscow and the Moscow region',
+          caption: 'Delivery: six zones from the MKAD out to 50 km with prices of RUB 1,500–4,000, Russian Post and warehouse pickup.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/kolesa-club/fitting.webp',
+          src2x: '/images/cases/kolesa-club/fitting-2x.webp',
+          alt: 'Tyre fitting prices for a 16-inch passenger car',
+          caption: 'Tyre fitting: a 16-inch passenger car package is RUB 3,500, swapping a ready set RUB 2,500, seasonal storage RUB 5,000.',
+          size: 'wide',
+          width: 1248,
+          height: 1000,
+        },
+        {
+          src: '/images/cases/kolesa-club/mobile.webp',
+          src2x: '/images/cases/kolesa-club/mobile-2x.webp',
+          alt: 'The kolesaclub.ru home page on a phone',
+          caption: 'Mobile: the same first screen, the menu collapses into an icon, tyre selection runs in a single column.',
+          size: 'phone',
+          width: 390,
+          height: 844,
+        },
+      ],
+    },
+    {
+      kind: 'cards',
+      title: 'Details that remove doubts',
+      lead: 'Not “a wide range”, but a clear entry point and honest stock.',
+      items: [
+        {
+          tag: 'Selection',
+          title: 'By car and by parameters',
+          text: 'Make, model, year and trim — or width, profile, diameter, season and studs. For wheels separately: PCD, offset and hub.',
+        },
+        {
+          tag: 'Assortment',
+          title: '66 tyre brands',
+          text: '741 sizes from R13 to R23, including 16C; summer, winter, studded and non-studded.',
+        },
+        {
+          tag: 'Wheels',
+          title: '110 brands, R14–R23',
+          text: '1,051 wheels with width, offset, number of holes, bolt pattern and hub diameter.',
+        },
+        {
+          tag: 'Stock',
+          title: 'Quantity on the page',
+          text: '“In stock (4)” and an order quantity. Not a “contact us” promise, but a warehouse figure.',
+        },
+        {
+          tag: 'Order',
+          title: 'Cart and one click',
+          text: 'Comparison, saved items and one-click purchase; the price applies to the online store.',
+        },
+        {
+          tag: 'Service',
+          title: 'Pickup and fitting',
+          text: 'Pickup from the warehouse on Yuzhnoportovaya, courier across Moscow and the region, Russian Post; tyre fitting and seasonal storage.',
+        },
+      ],
+    },
+    {
+      kind: 'bars',
+      title: 'What the site is made of',
+      lead: '2,192 addresses are products, sections and service pages, not one long home page.',
+      unit: 'public URLs',
+      items: [
+        { label: 'Products', value: 1792, display: '1,792' },
+        { label: 'Catalogue sections', value: 361, display: '361' },
+        { label: 'Pages and services', value: 39, display: '39' },
+      ],
+      note: 'Source: sitemap.xml of kolesaclub.ru, 1 December 2026. 741 + 1,051 = 1,792 products; 141 + 220 = 361 sections; 39 — static pages, stores, services, clients and service addresses.',
+    },
+    {
+      kind: 'table',
+      title: 'Engineering: a VPS and Bitrix without external layers',
+      lead: 'Catalogue, database, imports and exports live on one machine so the store does not depend on third-party services.',
+      columns: ['Layer', 'Solution', 'What it gives'],
+      rows: [
+        [
+          'Server',
+          'VPS: 4 vCPU, 8 GB RAM, 79 GB SSD on CentOS Stream 9',
+          'Site, database, cache and monitoring on one host; everything is updated and backed up in one place.',
+        ],
+        [
+          'Web',
+          'nginx 1.26 and PHP-FPM 8.2',
+          'nginx serves static files, PHP requests go through the FPM pool; TLS certificates renew through dehydrated.',
+        ],
+        [
+          'Platform',
+          '1C-Bitrix 26.11 and the Aspro Tires 2 template',
+          'Catalogue, cart, comparison, account and admin out of the box, without a custom storefront.',
+        ],
+        [
+          'Database and cache',
+          'MySQL 8 (Percona) and memcached',
+          'Products and prices live in the database; cache absorbs repeated queries.',
+        ],
+        [
+          'Imports',
+          'esol.importexportexcel and esol.importxml',
+          'Supplier XLSX and XML price lists reach the catalogue on a schedule; price and stock stay aligned with supply.',
+        ],
+        [
+          'Exports',
+          'acrit.exportproplus',
+          'Avito, VK, Facebook, Yandex Business and XLSX price lists are generated from one database by profile.',
+        ],
+        [
+          'Automation',
+          'A Python Telegram bot and dashboard',
+          'A batch of price lists from Telegram goes through Google Sheets, Bitrix and the exports; steps and timing are visible in the chat.',
+        ],
+        [
+          'Monitoring',
+          'Zabbix and Bitrix cron',
+          'The agent watches the server; cron refreshes prices, exports and notifications.',
+        ],
+        [
+          'SEO',
+          'A sitemap of 2,192 URLs',
+          'Search sees products, sections and pages; every product has its own address.',
+        ],
+      ],
+    },
+    {
+      kind: 'flow',
+      title: 'The buyer journey',
+      lead: 'One scenario — from size to pickup.',
+      steps: [
+        { label: '01', text: 'Lands on the site and chooses selection by car or by parameters.' },
+        { label: '02', text: 'Opens a product page and checks specifications, price and stock.' },
+        { label: '03', text: 'Adds to cart or buys in one click.' },
+        { label: '04', text: 'Chooses delivery, pickup or tyre fitting on Yuzhnoportovaya.' },
+        { label: '05', text: 'Collects the order or comes in for a wheel change; seasonal storage is next door.' },
+      ],
+    },
+    {
+      kind: 'text',
+      title: 'The result',
+      lead: 'The catalogue became the place where size, price and stock meet before the call.',
+      paragraphs: [
+        'The buyer finds tyres or wheels for their car or by parameters and sees price and stock on the product page. Selection, comparison and cart work on one catalogue; delivery, pickup and tyre fitting are described with prices, not general phrases.',
+        'A catalogue of 1,792 products updates from supplier price lists and goes to four marketplaces from one database. That removes manual reconciliation and lets the store carry the assortment its suppliers actually hold.',
+        'The server and platform belong to the store: Bitrix, MySQL and nginx run on its own VPS, and imports and exports run there too. The next step is to recalculate assortment and prices after seasonal deliveries and check that stock matches the warehouse.',
+      ],
+      aside: {
+        title: 'What you can check',
+        items: [
+          'Open /catalog/tires/: selection by parameters and by car.',
+          'Open the Michelin 225/45 R17 X-Ice North 4 page: price, stock and specifications.',
+          'Open /catalog/wheels/: PCD, offset and hub diameter filters.',
+          'Open /help/delivery/: six courier zones and Russian Post.',
+          'Open /services/shinomontazh/: package and seasonal storage prices.',
+        ],
+      },
+    },
+  ],
+  closing: {
+    title: 'A similar task?',
+    text: 'If you have a catalogue with sizes, suppliers and marketplace exports, I can show you how to build one journey from selection to pickup without reconciling price lists by hand.',
+  },
+}

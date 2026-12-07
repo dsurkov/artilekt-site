@@ -1,0 +1,22 @@
+ARTILEKT — artilekt.ru / artilekt.pro
+Copyright (c) 2026 Denis Surkov
+
+The MIT license in LICENSE covers the source code of this repository only.
+
+Not covered by the MIT license, all rights reserved:
+
+- site copy and marketing text in src/content/ (including every case study);
+- case-study imagery, screenshots, brand plates, OG images and fonts in public/
+  and src/assets/;
+- the ARTILEKT name and its visual identity;
+- client material: any content, data or screenshots relating to TIVA BEAUTY,
+  Yerevan Open 26, TELO, Berrika, YouCare, Kolesa Club, Uneco, Aglaya Hotel,
+  TRID Studio, Shulgina Design, Shtrih Design, I CAN FIX, MOLNIA and the other
+  named clients.
+
+You may read the code, learn from it and reuse the techniques. Do not republish
+the texts, the images or the client cases as your own, and do not deploy this
+repository as a live site under another identity.
+
+Third-party dependencies keep their own licenses; see package.json and their
+repositories.

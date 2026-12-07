@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Алёна Агафонова">
+    <title>Алёна Агафонова</title>
+    <g transform="translate(0 0) scale(1)">
+    <rect width="128" height="128" fill="#0a211d"/>
+    <path d="M28 100 L64 28 L100 100" fill="none" stroke="#eef1e8" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M44 76 H84" stroke="#c9ded4" stroke-width="6"/>
+    <circle cx="64" cy="60" r="9" fill="#e4572e"/>
+    <path d="M20 110 H108" stroke="#9fbcb2" stroke-width="2" opacity=".65"/>
+  </g>
+  </svg>

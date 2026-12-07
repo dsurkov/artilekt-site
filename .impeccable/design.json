@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T13:45:00Z",
+  "title": "Design System: Artilekt",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Paper White", "tonalRamp": ["#1a1a18", "#3a3a36", "#5f5f58", "#8a8a82", "#b4b4ac", "#d7d7d0", "#ecebe6", "#ffffff"] },
+      "wash": { "role": "neutral", "displayName": "Quiet Wash", "tonalRamp": ["#1a1a18", "#33332f", "#55554f", "#7d7d75", "#a3a39b", "#c8c7c0", "#e5e4de", "#f2f1ec"] },
+      "ink": { "role": "primary", "displayName": "Ink", "tonalRamp": ["#0b0b0b", "#262624", "#43433f", "#62625c", "#82827a", "#a5a59d", "#cacac2", "#f0f0ea"] },
+      "ink-2": { "role": "primary", "displayName": "Ink Soft", "tonalRamp": ["#0b0b0b", "#262624", "#42423e", "#5f5f58", "#808078", "#a3a39b", "#c9c8c0", "#efefe9"] },
+      "muted": { "role": "neutral", "displayName": "Muted Graphite", "tonalRamp": ["#121210", "#2c2c29", "#484844", "#64645d", "#82827a", "#a5a59d", "#cbcac2", "#f0f0ea"] },
+      "rule": { "role": "neutral", "displayName": "Hairline", "tonalRamp": ["#3d3d39", "#5a5a54", "#787870", "#96968d", "#b3b3aa", "#d7d7d0", "#e8e7e1", "#f7f6f2"] },
+      "signal": { "role": "accent", "displayName": "Signal Red", "tonalRamp": ["#3d0704", "#6a0d08", "#97150f", "#c01d14", "#e1261c", "#ea5a50", "#f39a93", "#fbd8d5"] },
+      "signal-ink": { "role": "accent", "displayName": "Signal Ink", "tonalRamp": ["#2b0503", "#4f0a06", "#73110b", "#9a1912", "#b81c14", "#d24137", "#e78b84", "#f8d3d0"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero и крупные утверждения; uppercase только в hero." },
+      "section": { "displayName": "Section", "purpose": "Заголовки секций и страниц второго уровня." },
+      "body": { "displayName": "Body", "purpose": "Абзацы и описания; мера 65–75 символов." },
+      "meta": { "displayName": "Meta", "purpose": "Отрасли, тарифы, единицы, подписи; uppercase с трекингом." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Переходы цвета, границ и стрелок." },
+      { "name": "map-drift", "value": "spring 0.055 / damping 0.82", "purpose": "Возврат узлов карты к базовым позициям после курсора." }
+    ],
+    "breakpoints": [
+      { "name": "lg", "value": "1100px" },
+      { "name": "md", "value": "900px" },
+      { "name": "sm", "value": "600px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Главное действие: Telegram, заявка, обсуждение задачи.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Обсудить задачу <svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></a>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; gap:10px; min-height:48px; padding:12px 20px; background:var(--ink,#0b0b0b); color:var(--paper,#fff); border:1px solid var(--ink,#0b0b0b); border-radius:0; font-family:'Onest Variable',system-ui,sans-serif; font-size:15px; font-weight:600; text-decoration:none; } .ds-btn:hover { background:var(--signal-ink,#b81c14); border-color:var(--signal-ink,#b81c14); } .ds-btn:focus-visible { outline:2px solid var(--signal-ink,#b81c14); outline-offset:3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Второе действие рядом с основным.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Смотреть кейсы <svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 8h11M9 3.5 13.5 8 9 12.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></a>",
+      "css": ".ds-btn-ghost { display:inline-flex; align-items:center; gap:10px; min-height:48px; padding:12px 20px; background:transparent; color:var(--ink,#0b0b0b); border:1px solid var(--ink,#0b0b0b); border-radius:0; font-family:'Onest Variable',system-ui,sans-serif; font-size:15px; font-weight:600; text-decoration:none; } .ds-btn-ghost:hover { background:var(--ink,#0b0b0b); color:var(--paper,#fff); } .ds-btn-ghost:focus-visible { outline:2px solid var(--signal-ink,#b81c14); outline-offset:3px; }"
+    },
+    {
+      "name": "Navigation Link",
+      "kind": "nav",
+      "description": "Верхняя навигация: meta-стиль, активная страница подчёркнута.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Услуги</a><a href=\"#\">Кейсы</a><a href=\"#\">Цены</a></nav>",
+      "css": ".ds-nav { display:flex; gap:28px; font-family:'Onest Variable',system-ui,sans-serif; font-size:12px; font-weight:600; letter-spacing:0.07em; text-transform:uppercase; } .ds-nav a { color:var(--ink,#0b0b0b); text-decoration:none; padding:6px 0; border-bottom:1px solid transparent; } .ds-nav a:hover, .ds-nav a[aria-current=page] { border-bottom-color:var(--ink,#0b0b0b); } .ds-nav a:focus-visible { outline:2px solid var(--signal-ink,#b81c14); outline-offset:3px; }"
+    },
+    {
+      "name": "Data Table",
+      "kind": "custom",
+      "description": "Цены и сроки: без карточек, с правым выравниванием цифр.",
+      "html": "<table class=\"ds-table\"><caption>Разработка</caption><thead><tr><th>Работа</th><th>От</th><th>Срок</th></tr></thead><tbody><tr><td>Лендинг под запуск</td><td class=\"ds-price\">90 000 ₽</td><td>2–3 недели</td></tr></tbody></table>",
+      "css": ".ds-table { width:100%; border-collapse:collapse; font-family:'Onest Variable',system-ui,sans-serif; font-size:15px; font-variant-numeric:tabular-nums; } .ds-table caption { text-align:left; font-size:19px; font-weight:700; padding-bottom:12px; } .ds-table th { text-align:left; font-size:11px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted,#5f5f58); padding:10px 16px 10px 0; border-bottom:1px solid var(--ink,#0b0b0b); } .ds-table td { padding:15px 16px 15px 0; border-bottom:1px solid var(--rule,#d7d7d0); } .ds-table th:last-child, .ds-table td:last-child { text-align:right; padding-right:0; } .ds-table .ds-price { font-weight:700; }"
+    },
+    {
+      "name": "Case Plate",
+      "kind": "custom",
+      "description": "Плашка кейса: рамка-линейка, без скруглений.",
+      "html": "<figure class=\"ds-plate\"><img src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23f2f1ec'/%3E%3Ccircle cx='120' cy='150' r='8' fill='%230b0b0b'/%3E%3Ccircle cx='290' cy='110' r='12' fill='%23e1261c'/%3E%3Cpath d='M120 150 290 110' stroke='%230b0b0b'/%3E%3C/svg%3E\" alt=\"Схема кейса\" style=\"width:100%;height:100%;object-fit:cover;display:block\" /></figure>",
+      "css": ".ds-plate { margin:0; aspect-ratio:4/3; overflow:hidden; background:var(--wash,#f2f1ec); border:1px solid var(--rule,#d7d7d0); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Сетка как аргумент",
+    "overview": "Сайт выглядит как инженерный документ, а не как маркетинговый лендинг: бумажное поле, чёрная краска, сигнальный красный, видимые линейки и крупная гротескная типографика. Швейцарская типографика здесь не стилизация, а способ показать процесс: всё измерено, подчинено сетке и не прячется за декором.",
+    "keyCharacteristics": [
+      "Белое поле и чёрная краска; красный только для действия и главного узла.",
+      "12-колоночная сетка с волосяными линейками и жёсткими углами.",
+      "Onest Variable: 400 / 600 / 800.",
+      "Таблицы вместо карточек; цифры табличные.",
+      "Одна авторская анимация — Three.js-карта системы."
+    ],
+    "rules": [
+      { "name": "The Signal Rule", "body": "Красный означает действие или результат, а не украшение.", "section": "colors" },
+      { "name": "The No-Gray-on-Color Rule", "body": "На тёмной подложке вторичный текст берётся из тёплой бумажной шкалы.", "section": "colors" },
+      { "name": "The Two-Weight Rule", "body": "Заголовок держится на размере и весе, без градиентов и обводок.", "section": "typography" },
+      { "name": "The Rule Rule", "body": "Любая граница — структурная линейка ink или разделитель rule.", "section": "layout" },
+      { "name": "The Flat-Paper Rule", "body": "Теней нет; глубина создаётся порядком слоёв и линейками.", "section": "elevation" }
+    ],
+    "dos": [
+      "Крупные заголовки с отрицательным трекингом, таблицы, линейки, асимметрия.",
+      "Подписи и цифры в meta-стиле.",
+      "Реальные кейсы и цены вместо обещаний.",
+      "Один акцентный цвет для действия."
+    ],
+    "donts": [
+      "Карточки с иконкой и заголовком как структура страницы.",
+      "Скругления, тени, градиенты.",
+      "Красный для длинного текста, серый на красном.",
+      "Автоматические entrance-анимации на каждой секции."
+    ]
+  }
+}

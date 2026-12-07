@@ -1,0 +1,356 @@
+import type { CaseStory } from './site'
+
+export const youcareStoryPt: CaseStory = {
+  kicker: 'Estudo de caso · produtos profissionais, catálogo, três línguas',
+  lead: [
+    'Um capitão de superiate, um responsável de housekeeping de hotel ou um proprietário de villa não procura uma marca. Procura um produto para uma superfície concreta: teca, vidro, pele, vinil. Se a resposta não estiver no site, escreve no WhatsApp e espera por um gestor.',
+    'A YouCare reuniu o catálogo da R.M.P. MARINE num só caminho: 21 produtos em cada uma das três línguas, áreas de aplicação e superfícies como montras próprias, volumes como variações de produto, pedido de polimento e condições de garantia. A encomenda é feita sem pagamento online: um gestor verifica o conteúdo, o envio e envia a fatura.',
+  ],
+  facts: [
+    { label: 'Cliente', value: 'R.M.P. MARINE SAS · YouCare, RMP Group, A-Glaze' },
+    { label: 'Localização', value: 'Reino Unido e França · vendas e polimento no local em todo o mundo' },
+    { label: 'Tarefa', value: 'encontrar um produto para uma superfície e enviar a encomenda sem troca de mensagens' },
+    { label: 'Papel', value: 'estrutura do catálogo, design, modelos Bricks, WooCommerce, línguas, conteúdo, SEO' },
+    { label: 'Formato', value: '227 URLs: 21 produtos × 3 línguas, 53 páginas, 111 arquivos de áreas e superfícies' },
+    { label: 'Stack', value: 'WordPress · Bricks · WooCommerce · Polylang Pro · ACF Pro' },
+  ],
+  metrics: [
+    { value: '227', label: 'URLs públicas', note: 'produtos, páginas e arquivos em três línguas' },
+    { value: '21', label: 'produtos por língua', note: '63 registos no total: RU, EN e FR' },
+    { value: '13', label: 'superfícies', note: 'da teca e do vidro à pele e ao ar' },
+    { value: '3', label: 'línguas', note: 'RU na raiz, EN e FR nos seus URLs' },
+  ],
+  blocks: [
+    {
+      kind: 'text',
+      title: 'Para quem, e porquê',
+      lead: 'O site vende o resultado numa superfície concreta, não um frasco.',
+      paragraphs: [
+        'A R.M.P. MARINE produz e vende químicos profissionais e polímeros de proteção: polidores, limpeza, desinfetantes, repelentes de água e proteção polimérica. O comprador é um capitão, imediato, responsável de limpeza de hotel, proprietário de villa ou detailer. Conhece a superfície e a tarefa, não a referência.',
+        'O catálogo tem 21 produtos por língua. Alguns produtos existem em vários volumes: o polidor SMR custa €60 por 500 ml e €480 por 5 l; o removedor de ferrugem vai de €36 a €840. Os preços são sem IVA e a encomenda é um pedido: um gestor verifica o volume, o envio e envia a fatura.',
+        'O site leva além da loja. Polimento e aplicação, garantia até três anos, a história da A-Glaze e o cuidado ambiental ficam ao lado do produto, porque o comprador escolhe um resultado na superfície, não uma embalagem.',
+      ],
+      aside: {
+        title: 'O que não podíamos perder',
+        items: [
+          '21 produtos com preço, volume e descrição.',
+          'Navegação por área de aplicação e por superfície.',
+          'Três línguas com URLs e produtos próprios.',
+          'Pedido de polimento e formulário de contacto.',
+          'Condições de garantia e entrega.',
+          'Carrinho, conta e pesquisa no catálogo.',
+        ],
+      },
+    },
+    {
+      kind: 'table',
+      title: 'O comprador procura uma superfície, não uma referência',
+      lead: 'Um catálogo comum começa pela categoria e pela marca. Aqui há várias entradas, e todas falam a língua do cliente.',
+      columns: ['Pergunta do comprador', 'O que faz um catálogo comum', 'O que fizemos aqui'],
+      rows: [
+        [
+          '«Com que limpo a teca?»',
+          'Uma lista por marca e categoria',
+          'Uma montra «Madeira (teca)»: produtos com preço, volume e botão de compra',
+        ],
+        [
+          '«O que serve para vidro?»',
+          'Pesquisa pelo nome do produto',
+          '13 montras de superfície: vidro, metal, pele, vinil, mármore, tecido, ar',
+        ],
+        [
+          '«Quanto preciso para um iate?»',
+          'Uma embalagem por cartão',
+          'Volumes como variações: SMR em 500 ml ou 5 l; ferrugem de 1 l a 25 l',
+        ],
+        [
+          '«Como encomendar e pagar?»',
+          'Carrinho e pagamento online',
+          'Pedido → gestor → fatura por email no prazo de um dia útil',
+        ],
+      ],
+      note: 'A navegação segue o caminho do comprador: área de aplicação → superfície → produto.',
+    },
+    {
+      kind: 'brand',
+      title: 'A ideia: azul-petróleo sobre um convés claro',
+      lead: 'A YouCare não é um «gradiente marinho»: é azul-petróleo profundo, uma superfície clara e fotografia grande do produto.',
+      paragraphs: [
+        'O nome youcare e o selo RMP Group ficam no cabeçalho e no rodapé; a A-Glaze aparece na barra superior como fabricante de polímeros. As três marcas não disputam o primeiro ecrã: cada uma tem o seu papel.',
+        'A tipografia é a pilha do sistema. Não há fontes web externas, por isso o texto não espera para carregar, e títulos e interface são iguais em macOS, Windows, Android e iOS.',
+        'O azul-petróleo #006072 sustenta o cabeçalho, as ligações e os preços; a superfície clara #F2F7F8 separa as montras dos cartões brancos. A fotografia do produto não é tingida: a cor da embalagem continua reconhecível.',
+      ],
+      logo: '/images/cases/youcare/en/logo.svg',
+      logoAlt: 'Marca YouCare com o selo RMP Group',
+      type: {
+        display: 'System UI',
+        text: 'System UI',
+        note: 'Uma pilha de sistema em todo o site: nenhum pedido ao Google Fonts.',
+      },
+    },
+    {
+      kind: 'palette',
+      title: 'Paleta: azul-petróleo, convés e branco',
+      lead: 'A cor separa a navegação, a superfície e o produto.',
+      items: [
+        { name: 'page', hex: '#F2F7F8', role: 'fundo das montras e secções' },
+        { name: 'paper', hex: '#FFFFFF', role: 'cartões de produto e conteúdo' },
+        { name: 'ink', hex: '#006072', role: 'cabeçalho, ligações, preços, títulos' },
+        { name: 'text', hex: '#000000', role: 'texto principal' },
+        { name: 'muted', hex: '#616161', role: 'legendas e características' },
+        { name: 'rule', hex: '#E4E7E9', role: 'molduras de cartões e separadores' },
+      ],
+    },
+    {
+      kind: 'wireframes',
+      title: 'Estrutura: da superfície à encomenda',
+      lead: 'Primeiro construímos o caminho do comprador, depois desenhámos as secções. Cada ecrã responde a uma pergunta.',
+      items: [
+        {
+          title: 'Primeiro ecrã',
+          caption: 'Vídeo «antes/depois» no casco de um iate, título e duas ações: o catálogo e o pedido de polimento.',
+          art: 'hero',
+        },
+        {
+          title: 'Montra',
+          caption: 'Título da superfície, quatro cartões seguidos, preço e compra. A mesma grelha numa categoria, área de aplicação e loja.',
+          art: 'proof',
+        },
+        {
+          title: 'Página de produto',
+          caption: 'Migalhas, foto, preço sem IVA, volumes, quantidade, descrição e características.',
+          art: 'process',
+        },
+      ],
+    },
+    {
+      kind: 'figures',
+      title: 'Página inicial e montras',
+      lead: 'Capturas do site em produção: o primeiro ecrã e uma montra de superfície. Não são renders nem conceitos.',
+      items: [
+        {
+          src: '/images/cases/youcare/en/hero.webp',
+          src2x: '/images/cases/youcare/en/hero-2x.webp',
+          alt: 'Primeiro ecrã de youcare.global com o vídeo Untreated / Treated by RMP',
+          caption: 'Primeiro ecrã: vídeo Untreated / Treated by RMP, título e duas ações — catálogo e pedido de polimento.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/youcare/en/surface.webp',
+          src2x: '/images/cases/youcare/en/surface-2x.webp',
+          alt: 'Montra Vidro com quatro produtos',
+          caption: 'Montra Vidro: quatro produtos, preço e botão de compra. Há páginas assim para 13 superfícies, 6 áreas de aplicação e 11 volumes.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+      ],
+    },
+    {
+      kind: 'figures',
+      title: 'Produto, marca e telemóvel',
+      lead: 'Páginas onde o comprador decide: o produto com volumes, a tecnologia A-Glaze, a empresa e a versão móvel.',
+      items: [
+        {
+          src: '/images/cases/youcare/en/product.webp',
+          src2x: '/images/cases/youcare/en/product-2x.webp',
+          alt: 'Página do produto SMR com preço e volumes',
+          caption: 'SMR: €60–€480 sem IVA, 500 ml e 5 l, quantidade e compra; abaixo, descrição, resultados e características.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/youcare/en/aglaze.webp',
+          src2x: '/images/cases/youcare/en/aglaze-2x.webp',
+          alt: 'Página A-Glaze sobre proteção polimérica',
+          caption: 'A-Glaze: 20 anos de produção de polímeros, barreira de 5/7 micron e testes de fabricantes de tinta. A página explica a tecnologia antes da compra.',
+          size: 'wide',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/youcare/en/eco.webp',
+          src2x: '/images/cases/youcare/en/eco-2x.webp',
+          alt: 'Bloco da empresa e ambiente com cinco selos',
+          caption: 'Empresa e ambiente: 20 anos, produção no Reino Unido, cinco selos ambientais e pedido de polimento.',
+          size: 'full',
+          width: 1248,
+          height: 900,
+        },
+        {
+          src: '/images/cases/youcare/en/mobile.webp',
+          src2x: '/images/cases/youcare/en/mobile-2x.webp',
+          alt: 'Primeiro ecrã da YouCare no telemóvel',
+          caption: 'Telemóvel: o mesmo primeiro ecrã e catálogo; o menu fecha num ícone, os produtos ficam numa coluna.',
+          size: 'phone',
+          width: 390,
+          height: 844,
+        },
+      ],
+    },
+    {
+      kind: 'cards',
+      title: 'Detalhes que eliminam perguntas',
+      lead: 'Não «uma gama ampla», mas uma entrada clara para cada comprador.',
+      items: [
+        {
+          tag: 'Superfícies',
+          title: '13 montras',
+          text: 'Vidro, metal, borracha, polipropileno, PVC, tinta, perspex, mármore, teca, tecido, pele, vinil, ar.',
+        },
+        {
+          tag: 'Volumes',
+          title: 'Variações de produto',
+          text: 'Um produto, vários volumes: 500 ml, 1 l, 5 l, 25 l. O preço e a referência mudam sem um novo cartão.',
+        },
+        {
+          tag: 'Aplicação',
+          title: '6 montras',
+          text: 'Iates, hotéis, boutiques, villas, automóveis, bicicletas — o catálogo visto pelos olhos do cliente.',
+        },
+        {
+          tag: 'Línguas',
+          title: '3 versões',
+          text: 'RU na raiz, EN e FR em /en/ e /fr/. Cada produto tem três registos e três URLs, ligados por hreflang.',
+        },
+        {
+          tag: 'Encomenda',
+          title: 'Fatura, não pagamento',
+          text: 'Não há pagamento online por decisão da empresa: a encomenda é verificada, o envio calculado e a fatura enviada por email.',
+        },
+        {
+          tag: 'Contacto',
+          title: 'Formulário em cada página',
+          text: 'Nome, telefone, chamada ou WhatsApp, pergunta — a janela «Pedir agora» está disponível em qualquer página.',
+        },
+      ],
+    },
+    {
+      kind: 'bars',
+      title: 'Do que é feito o site',
+      lead: '227 URLs não são uma página inicial comprida, mas três tipos de conteúdo com tarefas diferentes.',
+      unit: 'URLs públicas',
+      items: [
+        { label: 'Produtos', value: 63, display: '63' },
+        { label: 'Arquivos de áreas e superfícies', value: 111, display: '111' },
+        { label: 'Páginas e páginas de serviço', value: 53, display: '53' },
+      ],
+      note: 'Fonte: sitemap.xml de youcare.global, 1 de dezembro de 2026. 63 produtos — 21 em cada RU, EN e FR; 111 arquivos — 37 por língua.',
+    },
+    {
+      kind: 'table',
+      title: 'Engenharia sem camada extra',
+      lead: 'A equipa tem de gerir produtos, traduções e montras sozinha, e o comprador tem de ver o preço sem esperar por um gestor.',
+      columns: ['Camada', 'Solução', 'O que dá'],
+      rows: [
+        [
+          'Plataforma',
+          'WordPress, Bricks e tema filho',
+          'Páginas e modelos editam-se no construtor visual; elementos personalizados e consultas up-sell/cross-sell ficam no tema filho.',
+        ],
+        [
+          'Catálogo',
+          'WooCommerce: 6 categorias, 6 áreas de aplicação, 13 superfícies, 11 volumes',
+          'O comprador entra pela superfície ou área de aplicação, não pela referência.',
+        ],
+        [
+          'Variações',
+          'Produtos variáveis WooCommerce',
+          'O volume é uma variação: preço, referência e stock mudam no mesmo cartão.',
+        ],
+        [
+          'Línguas',
+          'Polylang Pro e Polylang for WooCommerce',
+          'RU, EN e FR com produtos, URLs e hreflang próprios.',
+        ],
+        [
+          'Encomenda',
+          'Checkout sem pagamento online',
+          'A encomenda vai para um gestor, a fatura chega por email; o envio mundial é calculado à mão.',
+        ],
+        [
+          'Conteúdo',
+          'Bricks e ACF Pro',
+          'Textos e montras editam-se no Bricks; os produtos relacionados são um campo ACF. Sem programador.',
+        ],
+        [
+          'Media',
+          'Imagens com carregamento diferido',
+          'O catálogo não carrega todas as fotos de uma vez; o primeiro ecrã leva o vídeo da marca.',
+        ],
+        [
+          'Pesquisa e conta',
+          'Pesquisa Bricks e conta WooCommerce',
+          'Pesquisa no catálogo e entrada na conta a partir do cabeçalho.',
+        ],
+        [
+          'SEO',
+          '227 URLs no sitemap, hreflang e canonical',
+          'A pesquisa vê três línguas e montras de superfície; as versões não competem.',
+        ],
+        [
+          'Administração',
+          'Loco Translate, Enable Media Replace, duplicação de conteúdos',
+          'Traduções, substituição de ficheiros e novos produtos sem programador.',
+        ],
+      ],
+    },
+    {
+      kind: 'table',
+      title: 'O que a medição mostrou',
+      lead: 'Lighthouse, 1 de dezembro de 2026. Um teste de laboratório, não dados de campo.',
+      columns: ['Verificação', 'Resultado', 'Fonte'],
+      rows: [
+        ['Página inicial, desktop', '92 desempenho, 96 boas práticas', 'Lighthouse desktop'],
+        ['Página inicial, móvel', '64 desempenho', 'Lighthouse mobile: vídeo de 9,5 MB no primeiro ecrã'],
+        ['Página de produto, móvel', '85 desempenho, 96 boas práticas', 'Lighthouse mobile'],
+        ['Fontes web externas', '0', 'Pilha do sistema, Google Fonts não é usado'],
+      ],
+      note: 'A página inicial móvel é limitada pelo vídeo da marca: 64 contra 92 no desktop. Produto e montras carregam mais leve; o próximo passo é comprimir o vídeo ou substituí-lo por um poster.',
+    },
+    {
+      kind: 'flow',
+      title: 'O caminho do comprador',
+      lead: 'Um cenário — da superfície à fatura.',
+      steps: [
+        { label: '01', text: 'Pesquisa no Google ou chega por uma ligação a uma montra de superfície.' },
+        { label: '02', text: 'Escolhe produto, volume e quantidade; vê o preço sem IVA.' },
+        { label: '03', text: 'Adiciona ao carrinho e envia a encomenda com a morada de entrega.' },
+        { label: '04', text: 'Um gestor verifica o conteúdo e o envio e envia a fatura por email.' },
+        { label: '05', text: 'Após o pagamento a encomenda segue; o trabalho de aplicação da RMP tem garantia até três anos.' },
+      ],
+    },
+    {
+      kind: 'quote',
+      text: '«Qualidade e garantia — o nosso lema!»',
+      source: 'Lema da RMP Group na página da empresa',
+    },
+    {
+      kind: 'text',
+      title: 'O resultado',
+      lead: 'O catálogo tornou-se um local de escolha, não uma vitrina com um telefone.',
+      paragraphs: [
+        'O comprador encontra o produto pela superfície ou área de aplicação, vê o preço e o volume antes de encomendar, e o carrinho recolhe um pedido. As três línguas vivem em URLs separados: russo na raiz, inglês e francês em /en/ e /fr/, com hreflang e registos de produto próprios.',
+        'A equipa gere 63 registos de produto, traduções e montras em Bricks e WooCommerce sem programador. A encomenda é tratada à mão — decisão da empresa, não falha: conteúdo, envio e fatura precisam de verificação humana.',
+        'O próximo passo é aliviar o vídeo do primeiro ecrã: dá uma imagem forte de antes/depois, mas custa caro no telemóvel. A página de produto já pontua 85 no Lighthouse.',
+      ],
+      aside: {
+        title: 'O que pode verificar',
+        items: [
+          'Abrir /en/surface/glass/: uma montra de superfície com quatro produtos.',
+          'Abrir /en/shop/smr-ultra-high-gloss-finish-polish/: €60–€480 sem IVA e volumes 500 ml / 5 l.',
+          'Alternar RU, EN e FR: cada produto tem três URLs e três registos.',
+          'Abrir /en/a-glaze/: tecnologia de polímeros e barreira de 5/7 micron.',
+          'Abrir /en/ordering-payment-and-delivery/: encomenda, fatura e entrega.',
+        ],
+      },
+    },
+  ],
+  closing: {
+    title: 'Tarefa semelhante?',
+    text: 'Se tem um catálogo com variações, várias línguas e um fluxo de encomenda sem pagamento online, mostro como construir um único caminho da superfície à fatura.',
+  },
+}

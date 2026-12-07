@@ -1,0 +1,49 @@
+{
+  "name": "artilekt-ru-site",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "VITE_LOCALE=ru vite",
+    "dev:en": "VITE_LOCALE=en vite",
+    "build": "tsc --noEmit && npm run build:ru && npm run build:en && npm run build:pt",
+    "build:ru": "VITE_LOCALE=ru vite build --outDir dist && VITE_LOCALE=ru vite build --ssr src/app/entry-server.tsx --outDir dist-ssr && VITE_LOCALE=ru OUT_DIR=dist SSR_DIR=dist-ssr/entry-server.js node scripts/prerender.mjs",
+    "build:en": "VITE_LOCALE=en vite build --outDir dist-en && VITE_LOCALE=en vite build --ssr src/app/entry-server.tsx --outDir dist-ssr-en && VITE_LOCALE=en OUT_DIR=dist-en SSR_DIR=dist-ssr-en/entry-server.js node scripts/prerender.mjs",
+    "preview": "vite preview --outDir dist --port 4173 --host 127.0.0.1 --bypass-lock",
+    "preview:en": "vite preview --outDir dist-en --port 4174 --host 127.0.0.1 --bypass-lock",
+    "typecheck": "tsc --noEmit",
+    "test:build": "node scripts/verify-build.mjs",
+    "test:e2e": "playwright test",
+    "test": "npm run test:build && npm run test:e2e",
+    "audit:lighthouse": "node scripts/lighthouse.mjs --runs=3",
+    "gen:plates": "node scripts/gen-plates.mjs",
+    "images": "node scripts/gen-images.mjs",
+    "images:responsive": "node scripts/responsive-images.mjs",
+    "deploy:ru": "rsync -az --chmod=D755,F644 --delete --exclude \".DS_Store\" dist/ t-artilekt:public_html/",
+    "deploy:en": "rsync -az --chmod=D755,F644 --delete --exclude \".DS_Store\" --exclude \"pt\" dist-en/ eu-root:/data/coolify/artilekt/dist/",
+    "deploy": "npm run build && npm run deploy:ru && npm run deploy:en && npm run deploy:pt",
+    "dev:pt": "VITE_LOCALE=pt vite",
+    "build:pt": "VITE_LOCALE=pt vite build --outDir dist-pt && VITE_LOCALE=pt vite build --ssr src/app/entry-server.tsx --outDir dist-ssr-pt && VITE_LOCALE=pt OUT_DIR=dist-pt SSR_DIR=dist-ssr-pt/entry-server.js node scripts/prerender.mjs && node scripts/pt-static.mjs",
+    "preview:pt": "VITE_LOCALE=pt vite preview --outDir dist-pt --port 4175 --host 127.0.0.1 --bypass-lock",
+    "deploy:pt": "rsync -az --chmod=D755,F644 --delete --exclude \".DS_Store\" dist-pt/pt/ eu-root:/data/coolify/artilekt/dist/pt/"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.3.1",
+    "@fontsource-variable/unbounded": "^5.3.0",
+    "gsap": "^3.15.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "lighthouse": "^13.7.0",
+    "typescript": "^7.0.0",
+    "vite": "^8.0.0"
+  }
+}
